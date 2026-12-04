@@ -60,9 +60,8 @@ const playground = [
             <div class="flex items-center justify-between">
                 <div>
                     <h1 class="text-3xl lg:text-6xl font-bold text-slate-900">
-                        Hi, I'm Ricky <span class="inline-block animate-wiggle"
-                            >👋</span
-                        >
+                        Hi, I'm Ricky{" "}
+                        <span class="inline-block animate-wiggle">👋</span>
                     </h1>
                     <p class="lg:text-2xl text-slate-700">software engineer</p>
                 </div>
@@ -94,41 +93,49 @@ const playground = [
                             class="absolute inset-0 size-full scale-125 object-cover transition-all duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] [clip-path:circle(0%_at_50%_100%)] group-hover:scale-100 group-aria-pressed:scale-100 group-hover:[clip-path:circle(75%_at_50%_50%)] group-aria-pressed:[clip-path:circle(75%_at_50%_50%)] motion-reduce:transition-none"
                         />
                     </button>
-                        <span
-                            aria-hidden="true"
-                            class="pointer-events-none absolute -bottom-1 right-0 lg:bottom-1 lg:-right-8 -rotate-6 whitespace-nowrap rounded-full bg-neutral-900 px-2.5 py-1 text-[10px] font-semibold text-neutral-50 shadow-lg shadow-black/20 ring-1 ring-neutral-700 transition duration-500 ease-[cubic-bezier(0.34,1.56,0.64,1)] peer-hover:translate-x-1 peer-hover:translate-y-3 peer-hover:-rotate-12 peer-hover:scale-110 peer-aria-pressed:translate-x-1 peer-aria-pressed:translate-y-3 peer-aria-pressed:-rotate-12 peer-aria-pressed:scale-110 lg:text-xs lg:peer-hover:translate-x-4 lg:peer-aria-pressed:translate-x-4 motion-reduce:transition-none"
-                        >
-                            keep learning 🚀
-                        </span>
+                    <span
+                        aria-hidden="true"
+                        class="pointer-events-none absolute -bottom-1 right-0 lg:bottom-1 lg:-right-8 -rotate-6 whitespace-nowrap rounded-full bg-neutral-900 px-2.5 py-1 text-[10px] font-semibold text-neutral-50 shadow-lg shadow-black/20 ring-1 ring-neutral-700 transition duration-500 ease-[cubic-bezier(0.34,1.56,0.64,1)] peer-hover:translate-x-1 peer-hover:translate-y-3 peer-hover:-rotate-12 peer-hover:scale-110 peer-aria-pressed:translate-x-1 peer-aria-pressed:translate-y-3 peer-aria-pressed:-rotate-12 peer-aria-pressed:scale-110 lg:text-xs lg:peer-hover:translate-x-4 lg:peer-aria-pressed:translate-x-4 motion-reduce:transition-none"
+                    >
+                        keep learning 🚀
+                    </span>
                 </div>
             </div>
         </div>
     </section>
     <section class="w-full bg-white">
         <div class="mx-auto max-w-2xl p-4">
-            <h2 class="lg:text-xl font-semibold text-slate-900">About<span class="text-blue-600">.</span></h2>
+            <h2 class="lg:text-xl font-semibold text-slate-900">
+                About<span class="text-blue-600">.</span>
+            </h2>
             <p class="text-pretty text-slate-700">
-                Currently working as a Fullstack Engineer, interested in backend
-                development, distributed systems, and infrastructures. Always passionate and open-minded to learn about
-                new technologies.
+                Software engineer with more than two years of hands-on
+                experience building production web applications and distributed
+                backend systems in the industry. Skilled in designing and
+                implementing scalable server-side architectures and reliable
+                infrastructure. Driven by continuous learning, always
+                open-minded to adopting new technologies and solving real-world
+                engineering problems.
             </p>
         </div>
     </section>
     <section class="w-full bg-white">
         <div class="mx-auto max-w-2xl p-4 space-y-2">
-            <h2 class="lg:text-xl font-semibold text-slate-900">Skills<span class="text-blue-600">.</span></h2>
+            <h2 class="lg:text-xl font-semibold text-slate-900">
+                Skills<span class="text-blue-600">.</span>
+            </h2>
             <div class="flex flex-wrap items-center gap-1.5">
-                {
-                    skills.map((skill) => (
-                        <SkillBadge {...skill} />
-                    ))
-                }
+                {skills.map((skill) => (
+                    <SkillBadge {...skill} />
+                ))}
             </div>
         </div>
     </section>
     <section class="w-full bg-white">
         <div class="mx-auto max-w-2xl p-4 space-y-2">
-            <h2 class="lg:text-xl font-semibold text-slate-900">Work Experience<span class="text-blue-600">.</span></h2>
+            <h2 class="lg:text-xl font-semibold text-slate-900">
+                Work Experience<span class="text-blue-600">.</span>
+            </h2>
             <div class="space-y-4">
                 <ExperienceCard
                     imageLoading="eager"
@@ -136,7 +143,7 @@ const playground = [
                     company="ColdSire"
                     title="Software Engineer (Fullstack)"
                     timeline="Jun 2024 - Now"
-                    content="Currently keeping ColdSire running smoothly so your campaigns and replies land safely every time."
+                    content="Currently keeping ColdSire running smoothly so your campaigns and replies land safely every time.\n\n• Reducing ~35% monthly infrastructure costs and improve automation reliability by building a standalone browserless API with load-balanced Chromium nodes, session management, and live session watch/replay.\n• Supported customer acquisition and onboarding by integrating 4+ sending platforms, enabling new users to connect and automatically monitor accounts on their preferred channels.\n• Streamlined team operations by integrating multiple supplier APIs into a single purchasing backend, eliminating manual provisioning, cancellation, and billing coordination across internal teams.\n• Turned user feedback and feature requests into product capabilities, expanding self-service functionality, workflow efficiency, and overall UX\n• Implemented end-to-end observability using OpenTelemetry, Prometheus, and Grafana, improving system visibility and accelerating root-cause analysis."
                 />
                 <ExperienceCard
                     imageLoading="eager"
@@ -144,102 +151,140 @@ const playground = [
                     company="PT Pundi Mas Berjaya"
                     title="Software Engineer Intern"
                     timeline="Oct 2020 - Mar 2021"
-                    content="• Delivered full-cycle web development across client websites and internal tools using HTML, CSS, JavaScript, and PHP (Laravel).\n• Collaborated with QA team to identify issues early and uphold application quality standards throughout development."
+                    content="• Built and deployed 2 end-to-end internal tools (TypeScript, Go, PostgreSQL)–an inventory management system and a physical server-room maintenance tracker–to automate redundant operational and infrastructure logging workflows.\n• Contributed to full-cycle development across 3 client-facing websites, partnering with the QA team to catch bugs early, resolve edge cases, and maintain strict quality standards prior to production release.\n• Delivered scalable, high-reliability solutions that bridged complex business needs with technical execution by prioritizing data-driven database optimization and strategic testing."
                 />
             </div>
         </div>
     </section>
     <section class="w-full bg-white">
         <div class="mx-auto max-w-2xl p-4 space-y-2">
-            <h2 class="lg:text-xl font-semibold text-slate-900">Playground<span class="text-blue-600">.</span></h2>
+            <h2 class="lg:text-xl font-semibold text-slate-900">
+                Playground<span class="text-blue-600">.</span>
+            </h2>
             <p class="text-slate-700">Things I built for fun.</p>
             <div class="space-y-3">
-                {
-                    playground.map((item) => (
-                        <a
-                            href={item.href}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            data-spotlight
-                            class="group relative flex min-h-52 flex-col overflow-hidden rounded-3xl border border-slate-200 bg-slate-50 p-5 transition-colors duration-300 hover:border-slate-900 motion-reduce:transition-none"
-                        >
-                            <span
-                                aria-hidden="true"
-                                class="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-300 group-hover:opacity-100 bg-[radial-gradient(320px_circle_at_var(--x,50%)_var(--y,50%),color-mix(in_oklab,var(--color-blue-600)_18%,transparent),transparent_70%)] motion-reduce:transition-none"
-                            ></span>
-                            <div class="flex items-start justify-between">
-                                <Image
-                                    src={item.logo}
-                                    alt=""
-                                    class="size-12 transition-transform duration-500 group-hover:scale-110 group-hover:-rotate-6 motion-reduce:transition-none"
-                                />
-                                <span class="flex size-9 shrink-0 items-center justify-center rounded-full border border-slate-200 bg-white text-slate-900 transition-all duration-300 group-hover:rotate-45 group-hover:border-transparent group-hover:bg-blue-600 group-hover:text-white motion-reduce:transition-none">
-                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></svg>
-                                </span>
-                            </div>
+                {playground.map((item) => (
+                    <a
+                        href={item.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        data-spotlight
+                        class="group relative flex min-h-52 flex-col overflow-hidden rounded-3xl border border-slate-200 bg-slate-50 p-5 transition-colors duration-300 hover:border-slate-900 motion-reduce:transition-none"
+                    >
+                        <span
+                            aria-hidden="true"
+                            class="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-300 group-hover:opacity-100 bg-[radial-gradient(320px_circle_at_var(--x,50%)_var(--y,50%),color-mix(in_oklab,var(--color-blue-600)_18%,transparent),transparent_70%)] motion-reduce:transition-none"
+                        ></span>
+                        <div class="flex items-start justify-between">
                             <Image
                                 src={item.logo}
                                 alt=""
-                                class="pointer-events-none absolute -right-8 -bottom-12 size-48 select-none opacity-10 grayscale transition-all duration-700 group-hover:-translate-x-2 group-hover:-translate-y-2 group-hover:opacity-25 group-hover:grayscale-0 motion-reduce:transition-none"
+                                class="size-12 transition-transform duration-500 group-hover:scale-110 group-hover:-rotate-6 motion-reduce:transition-none"
                             />
-                            <div class="relative mt-auto pt-4">
-                                <h3 class="text-2xl font-bold text-slate-900 lg:text-3xl">{item.name}</h3>
-                                <p class="mt-1 text-pretty text-sm text-slate-600">{item.description}</p>
-                            </div>
-                        </a>
-                    ))
-                }
+                            <span class="flex size-9 shrink-0 items-center justify-center rounded-full border border-slate-200 bg-white text-slate-900 transition-all duration-300 group-hover:rotate-45 group-hover:border-transparent group-hover:bg-blue-600 group-hover:text-white motion-reduce:transition-none">
+                                <svg
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    width="16"
+                                    height="16"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="2"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    aria-hidden="true"
+                                >
+                                    <path d="M7 7h10v10" />
+                                    <path d="M7 17 17 7" />
+                                </svg>
+                            </span>
+                        </div>
+                        <Image
+                            src={item.logo}
+                            alt=""
+                            class="pointer-events-none absolute -right-8 -bottom-12 size-48 select-none opacity-10 grayscale transition-all duration-700 group-hover:-translate-x-2 group-hover:-translate-y-2 group-hover:opacity-25 group-hover:grayscale-0 motion-reduce:transition-none"
+                        />
+                        <div class="relative mt-auto pt-4">
+                            <h3 class="text-2xl font-bold text-slate-900 lg:text-3xl">
+                                {item.name}
+                            </h3>
+                            <p class="mt-1 text-pretty text-sm text-slate-600">
+                                {item.description}
+                            </p>
+                        </div>
+                    </a>
+                ))}
             </div>
         </div>
     </section>
     <section class="w-full bg-white">
         <div class="mx-auto max-w-2xl p-4 space-y-2">
-            <h2 class="lg:text-xl font-semibold text-slate-900">Education<span class="text-blue-600">.</span></h2>
+            <h2 class="lg:text-xl font-semibold text-slate-900">
+                Education<span class="text-blue-600">.</span>
+            </h2>
             <div class="space-y-4">
                 <ExperienceCard
                     image={uibImage}
                     company="Universitas Internasional Batam"
                     title="Bachelor's degree, Computer Science"
                     timeline="2022 - 2026"
-                    content={"CGPA: 3.94/4.0\n• Leader and full-stack developer across several team projects.\n• \"Best Paper\" awards of the 7th National Conference for Community Service Project (NaCosPro) 2025."}
+                    content={
+                        'CGPA: 3.94/4.0\n• Certified Android Development Associate by Logical Operations.\n• Certified ABAP Workbench Foundation BC400 by SAP.\n• Certified Agile Scrum Fundamentals (ASF) by MindMagine.\n• Volunteering as a Programming Division member at the Information System Study Program Student Association (October 2023 – August 2024), assisting in event committees and speaking at a JavaScript workshop.\n• "Best Paper" awards of the 7th National Conference for Community Service Project (NaCosPro) 2025.'
+                    }
                 />
                 <ExperienceCard
                     image={mhsImage}
                     company="SMK Multistudi High School Batam"
                     title="Vocational High School, Computer Software Engineering"
                     timeline="2019 - 2022"
-                    content="• 3rd place in the Provincial Student Web Competency Competition."
+                    content="• 3rd place in the Provincial Student Web Competency Competition.\n• Certified Junior Web Programmer by Badan Nasional Sertifikasi Profesi (BNSP)."
                 />
             </div>
         </div>
     </section>
     <section class="w-full bg-white">
         <div class="mx-auto max-w-2xl p-4 space-y-2">
-            <h2 class="lg:text-xl font-semibold text-slate-900">Contact<span class="text-blue-600">.</span></h2>
+            <h2 class="lg:text-xl font-semibold text-slate-900">
+                Contact<span class="text-blue-600">.</span>
+            </h2>
             <p class="text-slate-700">
-                Shoot me a dm on <a
+                Shoot me a dm on{" "}
+                <a
                     href="https://www.linkedin.com/in/rickyroynardson"
                     target="_blank"
-                    class="text-blue-600 underline">linkedin</a
-                >. Or check my <a href="https://www.github.com/rickyroynardson" target="_blank" class="text-blue-600 underline">github</a>.
+                    class="text-blue-600 underline"
+                >
+                    linkedin
+                </a>
+                . Or check my{" "}
+                <a
+                    href="https://www.github.com/rickyroynardson"
+                    target="_blank"
+                    class="text-blue-600 underline"
+                >
+                    github
+                </a>
+                .
             </p>
         </div>
     </section>
-<script>
-    // Cursor-following gradient on playground cards.
-    for (const card of document.querySelectorAll<HTMLElement>("[data-spotlight]")) {
-        card.addEventListener("pointermove", (e) => {
-            const r = card.getBoundingClientRect();
-            card.style.setProperty("--x", `${e.clientX - r.left}px`);
-            card.style.setProperty("--y", `${e.clientY - r.top}px`);
-        });
-    }
+    <script>
+        // Cursor-following gradient on playground cards.
+        for (const card of document.querySelectorAll<HTMLElement>(
+            "[data-spotlight]",
+        )) {
+            card.addEventListener("pointermove", (e) => {
+                const r = card.getBoundingClientRect();
+                card.style.setProperty("--x", `${e.clientX - r.left}px`);
+                card.style.setProperty("--y", `${e.clientY - r.top}px`);
+            });
+        }
 
-    // Tap toggle for touch screens; hover covers desktop.
-    const avatar = document.getElementById("avatar");
-    avatar?.addEventListener("click", () => {
-        const pressed = avatar.getAttribute("aria-pressed") === "true";
-        avatar.setAttribute("aria-pressed", String(!pressed));
-    });
-</script>
+        // Tap toggle for touch screens; hover covers desktop.
+        const avatar = document.getElementById("avatar");
+        avatar?.addEventListener("click", () => {
+            const pressed = avatar.getAttribute("aria-pressed") === "true";
+            avatar.setAttribute("aria-pressed", String(!pressed));
+        });
+    </script>
 </NewLayout>
